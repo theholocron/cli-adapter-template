@@ -1,0 +1,1 @@
+# cli-adapter-template
